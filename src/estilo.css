@@ -1,0 +1,125 @@
+html{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    
+    
+}
+
+body {
+    background-color: #e0d7df;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+}
+
+
+.chatbox {
+    width: 45%;
+    height: auto;
+    margin: 50px;
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eed8f5;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1) ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.chatbox button {
+   font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: rgb(230, 57, 221);
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 10px;
+}
+.chatbox button:hover {
+    background-color: rgb(139, 0, 127);
+}
+
+.box {
+    width: 45%;
+    height: auto;
+    margin: 50px ;
+    padding: 10px 20px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1) ;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    background-color: #eed8f5;
+}
+
+#tela {
+    margin: 50px;
+    width: auto;
+    height: 200px;
+    font-size: 20px;
+    color: #000000;
+    border: solid 2px #000000;
+    border-radius: 10px;
+    background-color: #eed8f5;
+    padding: 2%;
+    
+    
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+    
+
+@media  (max-width: 600px){
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 960px;
+        height: auto;
+        max-width: 600px;
+    }
+    .chatbox{
+        width: 450px;
+        max-width: 600px;
+    }
+    #tela{
+        width: 450px;
+        height: 500px;
+        max-width: 600px;
+    }
+    .box{
+        width: 430px;
+    }
+
+}
+@media  (max-width: 800px){
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 960px;
+        height: auto;
+        max-width: 600px;
+    }
+    .chatbox{
+        width: 450px;
+        max-width: 600px;
+    }
+    #tela{
+        width: 450px;
+        height: 500px;
+        max-width: 600px;
+    }
+    .box{
+        width: 430px;
+    }
+
+}
+
