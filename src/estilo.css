@@ -138,13 +138,14 @@ body {
 
     .chatbox, .box {
         width: 90%;
-        margin: 23px ;
+        margin: 23px 0;
     }
 
     #tela {
         width: 90%;
         height: 300px;
-        margin: 20px 0;
+        margin: 23px;
     }
 }
+
 
